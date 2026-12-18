@@ -52,6 +52,8 @@ The project pages provide a summary of the context, my contribution, responsibil
 - [StayAtHomeIT2020](projects/stayathomeit2020.md) — Kotlin application created during the COVID-19 lockdown to compose and share layouts made of five photos with descriptions, including ViewModel-based state management and runtime permission handling.
 - [Skudo](projects/skudo.md) — Android tablet application for construction-site management, including worker, working-time and expense tracking.
 - [Chirp — Agentic Coding Experiment](projects/chirp-agentic-coding/README.md) — Kotlin Multiplatform / Compose Multiplatform case study focused on AI-agent-driven development with Claude Code, Figma Remote MCP, human-in-the-loop review, independent Gemini review, automated testing and accessibility hardening.
+- [Chirp — Spec-Driven Development Experiment](projects/chirp-spec-driven-development/README.md) - Kotlin Multiplatform and Compose Multiplatform experiment using Gemini CLI and GitHub Spec Kit, focused on specification-driven feature delivery, requirements traceability, automated cross-platform testing, human supervision, and comparative assessment of AI-assisted development workflows.\
+  **Key results:** 14/14 tasks accepted, 18/18 operational checkpoints completed, 156 passing test executions across Android and iOS targets.
 
 ## Source Code & Availability
 
