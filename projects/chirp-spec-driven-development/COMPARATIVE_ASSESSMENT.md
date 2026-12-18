@@ -58,6 +58,8 @@ specs/
     └── contracts/
 ```
 
+Spec Kit organizes persistent knowledge at the feature level, keeping requirements, planning decisions, tasks and acceptance scenarios together, while sharing a global constitution. This facilitates long-term maintainability, onboarding and selective context loading for AI agents.
+
 ## Planning and context management
 
 During the first experiment, Claude Code operated in Plan Mode before implementation, enabling read-only analysis and human approval of the proposed solution. Its built-in Plan subagent capability can delegate planning activities to a separate context, returning the results to the parent agent while reducing main-context pollution.
@@ -91,7 +93,7 @@ Both experiments provided traceability. The difference is that Spec Kit introduc
 
 | | Structured Agentic Coding | SDD |
 |---|---|---|
-| **Pros** | Flexible collaboration; customizable rules and skills; independent review; reference comparison. | Formalized requirements; granular task traceability; testing planned upfront. |
+| **Pros** | Flexible collaboration; customizable rules and skills; independent review; reference comparison. | Formalized requirements; **persistent feature-level knowledge**; granular task traceability; testing planned upfront. |
 | **Cons** | Relies on custom governance; no dedicated persistent task inventory; testing initially deferred. | Documentation overhead; unreliable self-verification; free-tier interruptions. |
 
 These observations are not a controlled comparison: the features, models, budget arrangements and starting points differ. The second experiment reuses infrastructure from the first. Tool behavior and free-tier interruptions should not be attributed automatically to the development methodology. No comparative productivity or cost advantage has been established.
