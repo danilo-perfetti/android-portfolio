@@ -24,6 +24,32 @@ flowchart TD
 
 Git milestones and acceptance criteria supported traceability. Test reports and diffs were checked against actual tool output rather than relying solely on the agent's completion claims.
 
+### From custom governance to formalized task traceability
+
+The earlier experiment already used `CLAUDE.md` and `.claude/rules/` for global constraints, `.claude/skills/register/SKILL.md` as a feature-specific playbook, a human-approved Implementation Plan, `AI_AGENT_JOURNAL.md`, Git history and review reports in `docs/reviews/`. The Register Skill covered requirements as well as technical and procedural guidance; it is only partially equivalent to a specification.
+
+Claude Code was used in Plan Mode before implementation. Its built-in Plan subagent capability can perform planning in an isolated context and return results to the parent agent; this is a documented tool capability, not proof of delegation during every experimental session. Spec Kit instead emphasizes standardized, persistent planning artifacts, providing a complementary foundation for governed agentic workflows.
+
+In the SDD workflow these concerns are expressed through more distinct artifacts:
+
+| Artifact | Purpose |
+|---|---|
+| `.specify/memory/constitution.md` | Project-wide principles and constraints |
+| `specs/001-password-strength-indicator/spec.md` | Requirements, user stories and acceptance criteria |
+| `plan.md`, `research.md`, `data-model.md`, `contracts/` | Implementation strategy and supporting design artifacts |
+| `tasks.md` | Persistent task identifiers, dependencies and completion states |
+| `quickstart.md` | Acceptance scenarios supporting verification |
+
+The remaining feature artifacts above reside in `specs/001-password-strength-indicator/`. See the [comparative assessment](COMPARATIVE_ASSESSMENT.md) for the corresponding artifact structures and planning flows.
+
+| Task | Activity | Dependency |
+|---|---|---|
+| T002 | Define password strength model | — |
+| T003 | Implement strength calculator | T002 |
+| T004 | Add calculator unit tests | T003 |
+
+The persistent task inventory formalized the work breakdown and dependencies rather than replacing the earlier workflow's traceability. It also provides a practical foundation for future dependency-aware delegation and independent review. Completion status alone is not evidence that a requirement has been satisfied.
+
 ## 3. Implementation — beyond the course
 
 | Layer | Contribution |

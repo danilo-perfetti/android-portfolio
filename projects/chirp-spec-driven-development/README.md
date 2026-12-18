@@ -6,7 +6,7 @@ A practical experiment in AI-assisted feature delivery for a Kotlin Multiplatfor
 
 ## Objective
 
-Extend the existing registration flow with a real-time, informational password strength indicator while preserving validation rules and registration behavior. Evaluate how a specification-driven workflow supports traceability, automated testing and human-controlled acceptance.
+Extend the existing registration flow with a real-time, informational password strength indicator while preserving validation rules and registration behavior. Evaluate how a specification-driven workflow formalizes requirements and task-level traceability, supports automated testing and human-controlled acceptance, and builds on the custom rules, feature-specific skill and review process of the earlier experiment.
 
 ## Technology
 
