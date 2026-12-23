@@ -30,3 +30,10 @@ Personal Android application created during the COVID-19 lockdown to let users c
 ## Source Code
 The project is available on Bitbucket:
 https://bitbucket.org/sf16h/stayathomeit2020/src/master/
+
+## Privacy Policy
+
+The application processes user-selected images and text locally
+on the device without collecting or sharing user data.
+
+[View Privacy Policy (EN / IT / FR)](https://danilo-perfetti.github.io/android-portfolio/privacy/stayathomeit2020/)
